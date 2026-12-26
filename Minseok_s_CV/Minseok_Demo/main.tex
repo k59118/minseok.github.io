@@ -1,0 +1,173 @@
+%-------------------------------------
+% Resum in LaTeX (XeLaTeX)
+% Author:  HF Yuan
+% Project: https://github.com/xyz-yuanhf/yuan-resume
+% Base on: https://github.com/mattyHerzig/mattys_resume
+%          http://www.jianxu.net/en/
+% License: MIT
+%------------------------------------
+
+\documentclass[a4paper, 10pt]{article}
+\usepackage{myresume}  % Style package
+\usepackage{graphicx}
+\usepackage{fontawesome5}  % FontAwesome 5
+
+% --------------------  START  --------------------
+\begin{document}
+
+% -------------------- HEADING --------------------
+
+\begin{minipage}[c]{0.15\textwidth}
+    \includegraphics[width=2cm]{minseok_cv.jpg}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.5\textwidth}
+    \centering
+    {\fontsize{24pt}{24pt}\selectfont \textsc{Minseok Kang}}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.3\textwidth}
+    \raggedleft
+    {\setstretch{1.0}
+    \faPhone*~(+82) 010-8276-8110\\
+    \faEnvelope~minskq@yonsei.ac.kr\\
+    \faGithub~\texttt{https://github.com/k59118}
+    }
+\end{minipage}
+    \\
+    \rule{\linewidth}{0.4pt}
+
+% -------------------- EDUCATION --------------------
+\sectionBlock{
+\section{Education}
+}{
+\eduHeading
+  {School of Computing, Yonsei University}{Seoul, Korea}
+  {M.S./Ph.D. in Artificial Intelligence}{2026 - Present}
+\itemListStart
+  \myItem{Research interests: AI Agents, Real-World Applications}
+\itemListEnd
+
+\eduHeading
+  {School of Computing, Yonsei University}{Seoul, Korea}
+  {B.S. in Computer Science}{2020 - 2026}
+
+}
+
+% -------------------- PUBLICATIONS --------------------
+\sectionBlock{
+\section{Publications}
+}{
+(* denotes equal contribution)
+\pubListStart
+\justifying
+\item Seungwon Lim, Jianxun Lian, \textbf{Minseok Kang}, Kai Tzu-iunn Ong, Youmin Sung, Yejin Son, Chan Young Park, Jinyoung Yeo. \\
+\textbf{Toward Valid Agent Evaluation: Reconciling Task Fidelity and Human Plausibility in LLM-Based Interactive User Simulation.}
+\textit{International Conference on Learning Representations (ICLR)}, 2027.
+
+\item Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi, \textbf{Minseok Kang}, Dongha Lee, Jinyoung Yeo. \\
+\textbf{Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences.}
+\textit{arXiv}, 2027.
+
+\item \textbf{Minseok Kang*}, Dongwook Choi*, Gyeom Hwangbo*, Seungwon Lim,
+Kai Tzu-iunn Ong, Jinyoung Yeo. \\
+\textbf{Apples on the Table? Evaluating Text-Guided 3D Scene Synthesis via
+Fine-Grained Constraint Verification.}
+\textit{Empirical Methods in Natural Language Processing (EMNLP) Main}, 2026.
+
+\item Kai Tzu-iunn Ong*, \textbf{Minseok Kang*}, Dongwook Choi*, Junhee Cho, Seungju Kim, Seungwon Lim, Geunha Jang, Minwoo Oh, Bogyung Jeong, Sunghwan Kim, Taeyoon Kwon, Jihye Han, Juyoung Wy, Jinyoung Yeo. \\ \textbf{Towards Direct Evaluation of Harness Optimizers
+via Priority Ranking.} 
+\textit{Neural Information Processing Systems (NeurIPS) Poster}, 2026.
+
+\item Namyoung Kim, Kai Tzu-iunn Ong, Yeonjun Hwang, \textbf{Minseok Kang},
+Iiseo Jihn, Gayoung Kim, Minju Kim, Jinyoung Yeo. \\ \textbf{PRINCIPLES: Synthetic Strategy Memory for Proactive Dialogue Agents.} \textit{Empirical Methods in Natural Language Processing (EMNLP) Findings}, 2025.
+
+\item Hyungjoo Chae*, Sunghwan Kim*, Junhee Cho*, Seungone Kim, Seungjun Moon, Gyeom Hwangbo, Dongha Lim, Minjin Kim, Yeonjun Hwang, Minju Gwak, Dongwook Choi, \textbf{Minseok Kang}, Gwanhoon Im, ByeongUng Cho, Hyojun Kim, Jun Hee Han, Taeyoon Kwon, Minju Kim, Beong-woo Kwak, Dongjin Kang, Jinyoung Yeo. \\ \textbf{WEB-SHEPHERD: Advancing PRMs for Reinforcing Web Agents.} \textit{Neural Information Processing Systems (NeurIPS) Spotlight}, 2025.
+\pubListEnd
+}
+
+\sectionBlock{
+\section{Publications}
+}{
+\pubListStart
+\justifying
+\setcounter{enumi}{6}
+\item Minju Kim, Dongje Yoo, Yeonjun Hwang, \textbf{Minseok Kang}, Namyoung Kim, Minju Gwak, Beong-woo Kwak, Hyungjoo Chae, Harim Kim, Yunjoong Lee, Min Hee Kim, Dayi jung, Kyong-Mee Chung, Jinyoung Yeo. \\ \textbf{Can You Share Your Story? Modeling Clients’ Metacognition and Openness for LLM Therapist Evaluation.} \textit{Association for Computational Linguistics (ACL) Findings}, 2025.
+
+\item \textbf{Minseok Kang}, Suhyeon Choi, Woohyun Kim, Jaehyeon Kim, Seokheon Cho. \\ \textbf{Development of an Artificial Intelligence-Based Prediction System for Short-Term Solar Power Generation.} \textit{IEEE International Conference on Consumer Electronics (ICCE)}, 2025.
+
+\item Suyeon Lee*, Sunghwan Kim*, Minju Kim*, Dongjin Kang, Dongil Yang, Harim Kim, \textbf{Minseok Kang}, Dayi Jung, Min Hee Kim, Seungbeen Lee, Kyoung-Mee Chung, Youngjae Yu, Dongha Lee, Jinyoung Yeo. \\ \textbf{Cactus: Towards psychological counseling conversations using cognitive behavioral theory.} \textit{Empirical Methods in Natural Language Processing (EMNLP) Findings}, 2024.
+\pubListEnd
+}
+
+% -------------------- PROJECTS --------------------
+% \sectionBlock{
+% \section{Academic Services}
+% }{
+% \projHeading
+% {\textbf{Advanced Optimization Techniques for Smart Grid Management}}
+% {National Natural Science Foundation of China (NSFC)} {2023.01 - 2024.01}
+
+% }
+
+% -------------------- INTERNSHIPS --------------------
+\sectionBlock{
+\section{Research Experiences}
+}{
+\internHeading
+  {Lang\&AGI Lab, Yonsei Univ.}{Seoul, Korea}{2024.04 - Present}
+\itemListStart
+  \myItem{Conducted research on dialogue agents, focusing on their proactivity and  interaction capabilities as a research intern.}
+  \myItem{Performed a series of experiments to derive insights into model behavior and performance.}
+\itemListEnd
+\internHeading
+  {Qualcomm Institute.}{San Diego, USA}{2024.01 - 2024.02}
+\itemListStart
+  \myItem{Study core concepts in machine learning and data science as a visiting student.}
+  \myItem{Conduct research applying various machine learning algorithms to real-world scenarios for demand prediction.}
+\itemListEnd
+}
+
+% -------------------- AWARDS & HONORS --------------------
+\sectionBlock{
+\section{Awards\\and\\Scholarships}
+}{
+\awardListStart
+\justifying
+\item \emph{Encouragement Award}, Yonsei University, AGI Agent Hackathon \hfill 2025.04
+\item \emph{Excellence Award}, Yonsei University, AI Convergence Idea Contest \hfill 2024.01
+\item \emph{National Science \& Technology Scholarship}, Yonsei University \hfill Full scholarship
+\awardListEnd
+}
+
+% -------------------- OTHERS --------------------
+\sectionBlock{
+\section{Academic Services}
+}{
+\skillListStart
+\justifying
+\item \emph{Reviewers for}: \textit{EMNLP 2025, 2026 NeurIPS 2026}
+\item \emph{Teaching Assistant}
+\itemListStart
+  \myItem{\textbf{Introduction to Natural Language Processing,} SK Academy} \hfill 2025.07
+\itemListEnd
+% \item \phantom{\emph{Reviewers for}:} \textit{International Conference on Optimization and Machine Learning},
+% \item \phantom{\emph{Reviewers for}:} \;...
+\skillListEnd
+}
+
+% -------------------- SKILLS --------------------
+\sectionBlock{
+\section{Skills}
+}{
+\skillListStart
+\justifying
+\item \emph{Languages}: Korean (Native), English (Fluent).
+\item \emph{Programming}: {\Courier \fontsize{11pt}{11pt}\selectfont Python}, {\Courier \fontsize{11pt}{11pt}\selectfont C}, {\Courier \fontsize{11pt}{11pt}\selectfont C++}, {\Courier \fontsize{11pt}{11pt}\selectfont JAVA}.
+\item \emph{Frameworks}: LangChain, Pytorch.
+\skillListEnd
+}
+
+
+\end{document}
+
